@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1, viewport-fit=cover">
+<title>Mina Habeeb | Back-End Developer &amp; CS Student</title>
+<meta name="description" content="Mina Habeeb Gouda — Back-End Developer, Computer Science Student at Sohag University, Head of COOD.X Student Activity.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Rajdhani:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<!-- ============ PRELOADER ============ -->
+<div class="preloader" id="preloader">
+  <div class="preloader__mark">MH</div>
+  <div class="preloader__bar"><span></span></div>
+  <div class="preloader__label" data-ar="بنجهز الموقع…">SPINNING THE WEB…</div>
+</div>
+
+<!-- ============ 3D CANVAS BACKGROUND ============ -->
+<canvas id="web-canvas"></canvas>
+
+<!-- ============ NAV ============ -->
+<header class="nav" id="nav">
+  <a href="#top" class="nav__mark">
+    <span class="nav__mark-glyph">M<span class="nav__mark-dot">/</span>H</span>
+  </a>
+  <nav class="nav__links">
+    <a href="#projects"><span class="nav__idx">01</span><span data-ar="المشاريع">Projects</span></a>
+    <a href="#about"><span class="nav__idx">02</span><span data-ar="نبذة عني">About</span></a>
+    <a href="#skills"><span class="nav__idx">03</span><span data-ar="المهارات">Skills</span></a>
+    <a href="#services"><span class="nav__idx">04</span><span data-ar="الخدمات">Services</span></a>
+    <a href="#contact"><span class="nav__idx">05</span><span data-ar="تواصل">Contact</span></a>
+  </nav>
+  <a href="#contact" class="btn btn--ghost btn--sm nav__cta"><span data-ar="تواصل معي">Let's Talk</span></a>
+  <button class="lang-toggle mono" id="langToggle" type="button" aria-label="Switch language">
+    <span class="lang-toggle__opt is-active" data-lang="en">EN</span>
+    <span class="lang-toggle__opt" data-lang="ar">AR</span>
+  </button>
+  <button class="nav__burger" id="navBurger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+</header>
+
+<main>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="top">
+    <div class="hero__grid-overlay"></div>
+    <div class="hero__inner">
+      <div class="hero__portrait">
+        <span class="hero__portrait-ring hero__portrait-ring--1"></span>
+        <span class="hero__portrait-ring hero__portrait-ring--2"></span>
+        <img src="assets/images/profile.jpg" alt="Mina Habeeb Gouda" class="hero__portrait-img">
+        <span class="hero__portrait-badge mono">● <span data-ar="متاح للعمل">Open to Work</span></span>
+      </div>
+
+      <p class="eyebrow"><span class="eyebrow__dot"></span><span data-ar="سوهاج، مصر — متاح للعمل في الباك إند">Sohag, Egypt — Available for Back-End Work</span></p>
+      <h1 class="hero__title">
+        <span class="hero__title-line">MINA HABEEB</span>
+        <span class="hero__title-line hero__title-line--accent">GOUDA</span>
+      </h1>
+      <p class="hero__arabic">مينا حبيب جوده</p>
+      <p class="hero__role"><span data-ar="مطور باك إند">Back-End Developer</span> <span class="hero__role-amp">&amp;</span> <span data-ar="طالب علوم حاسب">Computer Science Student</span></p>
+      <p class="hero__desc" data-ar-html="بابني المنطق اللي تحت الواجهة — خوارزميات نضيفة، هياكل بيانات متينة، وتجارب الويب اللي فريقي بيطلعها فوقها. حاليًا بقود &lt;strong&gt;COOD.X&lt;/strong&gt; في جامعة سوهاج.">I build the logic underneath the interface — clean algorithms, solid data structures, and the web experiences my team ships in front of them. Currently leading <strong>COOD.X</strong> at Sohag University.</p>
+
+      <div class="hero__stats">
+        <div class="stat-pill">
+          <span class="stat-pill__val">2029</span>
+          <span class="stat-pill__label" data-ar="التخرج">Graduation</span>
+        </div>
+        <div class="stat-pill">
+          <span class="stat-pill__val">COOD.X</span>
+          <span class="stat-pill__label" data-ar="رئيس النشاط">Head of Activity</span>
+        </div>
+        <div class="stat-pill">
+          <span class="stat-pill__val">MCIT</span>
+          <span class="stat-pill__label" data-ar="مطور معتمد">Certified Dev</span>
+        </div>
+      </div>
+
+      <div class="hero__cta">
+        <a href="#projects" class="btn btn--primary">
+          <span data-ar="استعرض المشاريع">View Projects</span>
+          <svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a href="#contact" class="btn btn--ghost">
+          <span data-ar="تواصل معايا">Get In Touch</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="hero__scroll">
+      <span data-ar="مرّر لتحت">SCROLL</span>
+      <div class="hero__scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ============ PROJECTS ============ -->
+  <section class="section" id="projects">
+    <div class="section__head">
+      <p class="eyebrow"><span class="eyebrow__dot"></span><span data-ar="01 — المشاريع">01 — Projects</span></p>
+      <h2 class="section__title" data-ar="مواقع قمت بتنفيذها">Sites I've shipped</h2>
+      <p class="section__sub" data-ar="خمس مشاريع لعملاء ومشاريع شخصية — كل واحد بستايل وجمهور مختلف، بنفس الانضباط التقني تحتهم.">Five client and personal builds — each one a different theme, a different audience, same back-end discipline underneath.</p>
+    </div>
+
+    <div class="projects-grid">
+
+      <article class="project-card tilt">
+        <div class="project-card__media">
+          <img src="assets/images/project-rashedgad.jpg" alt="Rashed Gad Nazir — Electrical Projects Director portfolio" loading="lazy">
+          <div class="project-card__overlay"></div>
+        </div>
+        <div class="project-card__body">
+          <div class="project-card__tags">
+            <span class="tag mono">HTML5</span>
+            <span class="tag mono">CSS3</span>
+            <span class="tag mono">JavaScript</span>
+            <span class="tag mono">AR/EN</span>
+          </div>
+          <h3>Rashed Gad Nazir</h3>
+          <p data-ar="بورتفوليو تنفيذي ثنائي اللغة لمدير مشاريع كهربائية كبير — أكتر من 20 سنة خبرة، معايير التزام KOC/MEW، وقيم مناقصات بملايين الدنانير معروضة كحائط إحصائيات.">Bilingual executive portfolio for a senior electrical projects director — 20+ years of experience, KOC/MEW compliance standards, and multi-million KD tender values presented as a stat wall.</p>
+          <div class="project-card__actions">
+            <a href="https://minahabeeb716-design.github.io/ENG-Rashed/" target="_blank" rel="noopener" class="btn btn--sm btn--primary"><span data-ar="معاينة مباشرة">Live Demo</span></a>
+            <a href="https://github.com/minahabeeb716-design" target="_blank" rel="noopener" class="btn btn--sm btn--ghost">GitHub</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card tilt">
+        <div class="project-card__media">
+          <img src="assets/images/project-jamalhabib.jpg" alt="Jamal Habib — Senior Accountant CV site" loading="lazy">
+          <div class="project-card__overlay"></div>
+        </div>
+        <div class="project-card__body">
+          <div class="project-card__tags">
+            <span class="tag mono">HTML5</span>
+            <span class="tag mono">CSS3</span>
+            <span class="tag mono">JavaScript</span>
+            <span class="tag mono">EN/AR</span>
+          </div>
+          <h3 data-ar="جمال حبيب — موقع السيرة الذاتية">Jamal Habib — CV Site</h3>
+          <p data-ar="سيرة ذاتية رقمية داكنة بلمسة ذهبية لمحاسب أول في الكويت. مبنية حول زرار تبديل لغة، سيرة قابلة للتحميل، ولغة بصرية فاخرة هادئة تناسب جمهور المجال المالي.">A dark, gold-accented digital CV for a senior accountant in Kuwait. Built around a language toggle, a downloadable resume, and a quiet luxury visual language suited to a finance audience.</p>
+          <div class="project-card__actions">
+            <a href="https://minahabeeb716-design.github.io/JamalHabib/" target="_blank" rel="noopener" class="btn btn--sm btn--primary"><span data-ar="معاينة مباشرة">Live Demo</span></a>
+            <a href="https://github.com/minahabeeb716-design" target="_blank" rel="noopener" class="btn btn--sm btn--ghost">GitHub</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card tilt">
+        <div class="project-card__media">
+          <img src="assets/images/project-markoromany.jpg" alt="Dr. Marko Romany — medical student portfolio" loading="lazy">
+          <div class="project-card__overlay"></div>
+        </div>
+        <div class="project-card__body">
+          <div class="project-card__tags">
+            <span class="tag mono">HTML5</span>
+            <span class="tag mono">CSS3</span>
+            <span class="tag mono">JavaScript</span>
+            <span class="tag mono">Arabic-first</span>
+          </div>
+          <h3>Dr. Marko Romany</h3>
+          <p data-ar="بورتفوليو لطالب طب مستقبله طب أطفال — رسمة حلزون DNA متحركة، سجل تدريب إكلينيكي حي، وإحصائيات أكاديمية بتتحدث مع تقدم الطالب في الدراسة.">A medical-student portfolio for a future pediatrician — animated DNA-helix graphic, a live clinical internship log, and academic stats that update as the student progresses through school.</p>
+          <div class="project-card__actions">
+            <a href="https://minahabeeb716-design.github.io/marko-romany/" target="_blank" rel="noopener" class="btn btn--sm btn--primary"><span data-ar="معاينة مباشرة">Live Demo</span></a>
+            <a href="https://github.com/minahabeeb716-design" target="_blank" rel="noopener" class="btn btn--sm btn--ghost">GitHub</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card tilt">
+        <div class="project-card__media">
+          <img src="assets/images/project-marysamy.jpg" alt="Mary Samy — content creator showcase site" loading="lazy">
+          <div class="project-card__overlay"></div>
+        </div>
+        <div class="project-card__body">
+          <div class="project-card__tags">
+            <span class="tag mono">HTML5</span>
+            <span class="tag mono">CSS3</span>
+            <span class="tag mono">JavaScript</span>
+            <span class="tag mono">Filterable Grid</span>
+          </div>
+          <h3>Mary Samy</h3>
+          <p data-ar="موقع عرض بالأسود والذهبي لصانعة محتوى، مبني حول جاليري وسائط قابل للفلترة — حملات، جلسات تصوير، وظهورات مصنفة في تصنيفات يقدر الجمهور يتصفحها مباشرة.">A black-and-gold showcase site for a content creator, built around a filterable media gallery — campaigns, brand shoots, and appearances sorted into categories the audience can browse live.</p>
+          <div class="project-card__actions">
+            <a href="https://minahabeeb716-design.github.io/Mary-Samy/" target="_blank" rel="noopener" class="btn btn--sm btn--primary"><span data-ar="معاينة مباشرة">Live Demo</span></a>
+            <a href="https://github.com/minahabeeb716-design" target="_blank" rel="noopener" class="btn btn--sm btn--ghost">GitHub</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card tilt">
+        <div class="project-card__media">
+          <img src="assets/images/project-invitation.jpg" alt="Digital wedding invitation site" loading="lazy">
+          <div class="project-card__overlay"></div>
+        </div>
+        <div class="project-card__body">
+          <div class="project-card__tags">
+            <span class="tag mono">HTML5</span>
+            <span class="tag mono">CSS3</span>
+            <span class="tag mono">JavaScript</span>
+            <span class="tag mono">Motion</span>
+          </div>
+          <h3 data-ar="دعوة زفاف">Wedding Invitation</h3>
+          <p data-ar="دعوة رقمية بصفحة واحدة — فراشات متحركة فوق خلفية عنابية غامقة، آية قرآنية في المنتصف، وزرار تشغيل موسيقى خلفية للضيوف اللي بيفتحوا اللينك.">A single-page digital invitation — animated butterflies drifting over a deep maroon canvas, a Quranic verse as the centerpiece, and a background-music toggle for guests opening the link.</p>
+          <div class="project-card__actions">
+            <a href="https://minahabeeb716-design.github.io/invitation/" target="_blank" rel="noopener" class="btn btn--sm btn--primary"><span data-ar="معاينة مباشرة">Live Demo</span></a>
+            <a href="https://github.com/minahabeeb716-design" target="_blank" rel="noopener" class="btn btn--sm btn--ghost">GitHub</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card project-card--soon tilt" id="comingSoonCard">
+        <div class="project-card--soon__web" aria-hidden="true"></div>
+        <div class="project-card--soon__inner">
+          <span class="project-card--soon__pulse"></span>
+          <h3 data-ar-html="مشاريع جديدة&lt;br&gt;قريبًا">More Projects<br>Coming Soon</h3>
+          <p data-ar="دايمًا في مشاريع جديدة تحت الشغل. تابع الجيت هاب عشان تشوف أحدث شغلي.">New builds are always in progress. Check GitHub for the freshest work.</p>
+          <a href="https://github.com/minahabeeb716-design" target="_blank" rel="noopener" class="btn btn--sm btn--ghost"><span data-ar="تابعني على GitHub">Follow on GitHub</span></a>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="section" id="about">
+    <div class="section__head">
+      <p class="eyebrow"><span class="eyebrow__dot"></span><span data-ar="02 — نبذة عني">02 — About</span></p>
+      <h2 class="section__title" data-ar="الطريق لحد دلوقتي">The path so far</h2>
+    </div>
+
+    <div class="about">
+      <p class="about__intro" data-ar="شغلي دلوقتي مبني على تلات خيوط: دراسة علوم حاسب مبنية على منطق باك إند حقيقي، دور قيادي بستخدم فيه المنطق ده لخدمة طلاب تانيين، وشهادة صناعية دفعت الشغل ده لمستوى الإنتاج الحقيقي.">Three threads make up my work right now: a Computer Science degree grounded in real back-end logic, a leadership role that puts that logic to work for other students, and an industry certification that pushed it into production-ready code.</p>
+
+      <div class="timeline">
+        <div class="timeline__track"></div>
+
+        <article class="timeline__item">
+          <div class="timeline__node"></div>
+          <div class="timeline__card tilt">
+            <span class="timeline__tag mono" data-ar="تعليم">EDUCATION</span>
+            <h3 data-ar="بكالوريوس علوم حاسب">B.Sc. Computer Science</h3>
+            <p class="timeline__meta" data-ar="جامعة سوهاج · دفعة 2029">Sohag University · Class of 2029</p>
+            <p data-ar="بدرس الأساسيات اللي كل حاجة تانية مبنية عليها — خوارزميات، هياكل بيانات، وتصميم كائني التوجه — مع تركيز متزايد على بنية الباك إند.">Studying the fundamentals that everything else is built on — algorithms, data structures, and object-oriented design — with a growing focus on back-end architecture.</p>
+          </div>
+        </article>
+
+        <article class="timeline__item">
+          <div class="timeline__node"></div>
+          <div class="timeline__card tilt">
+            <span class="timeline__tag mono" data-ar="قيادة">LEADERSHIP</span>
+            <h3 data-ar="رئيس نشاط COOD.X">Head of COOD.X</h3>
+            <p class="timeline__meta" data-ar="نشاط طلابي · جامعة سوهاج">Student Activity · Sohag University</p>
+            <p data-ar="بدير الجانب التقني لنشاط طلابي — تنظيم فعاليات، إدارة فريق، وإدخال طلاب تانيين لأول مرة في عالم البرمجة.">Running the technical side of a student activity — organizing events, managing a team, and giving other students their first real push into code.</p>
+          </div>
+        </article>
+
+        <article class="timeline__item">
+          <div class="timeline__node"></div>
+          <div class="timeline__card tilt">
+            <span class="timeline__tag mono" data-ar="شهادة">CERTIFICATION</span>
+            <h3 data-ar="شهادة تطوير الويب">Web Development Certification</h3>
+            <p class="timeline__meta" data-ar="مركز Creativa للابتكار — وزارة الاتصالات / ITIDA / TIEC">Creativa Innovation Hub — MCIT / ITIDA / TIEC</p>
+            <p data-ar="برنامج منظم ومدعوم من وزارة الاتصالات وتكنولوجيا المعلومات المصرية نقل مهاراتي في HTML/CSS/JS من التعلم الذاتي لمستوى الإنتاج الاحترافي.">A structured, industry-backed program from Egypt's Ministry of Communications and Information Technology that took my HTML/CSS/JS from self-taught to production-grade.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SKILLS ============ -->
+  <section class="section section--alt" id="skills">
+    <div class="section__head">
+      <p class="eyebrow"><span class="eyebrow__dot"></span><span data-ar="03 — المهارات">03 — Skills</span></p>
+      <h2 class="section__title" data-ar="بابني بيه إيه">What I build with</h2>
+    </div>
+
+    <div class="skills-grid">
+      <div class="skill-card tilt">
+        <div class="skill-card__icon">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M8 3L2 12l6 9M16 3l6 9-6 9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <h3 data-ar="لغات البرمجة">Programming Languages</h3>
+        <ul class="skill-card__list mono">
+          <li>C++</li>
+          <li>JavaScript (ES6+)</li>
+          <li>HTML5</li>
+          <li>CSS3</li>
+        </ul>
+      </div>
+
+      <div class="skill-card tilt">
+        <div class="skill-card__icon">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M4 6h16M4 12h16M4 18h10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="19" cy="18" r="2" stroke="currentColor" stroke-width="1.6"/></svg>
+        </div>
+        <h3 data-ar="المهارات الأساسية">Core Competencies</h3>
+        <ul class="skill-card__list mono">
+          <li data-ar="منطق الباك إند والخوارزميات">Back-End &amp; Algorithmic Logic</li>
+          <li data-ar="حل المشكلات">Problem Solving</li>
+          <li data-ar="هياكل البيانات">Data Structures</li>
+          <li data-ar="مفاهيم البرمجة كائنية التوجه">OOP Concepts</li>
+        </ul>
+      </div>
+
+      <div class="skill-card tilt">
+        <div class="skill-card__icon">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M12 2l2.9 6.3L21 9l-5 4.6L17.5 21 12 17.3 6.5 21 8 13.6 3 9l6.1-.7L12 2z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+        </div>
+        <h3 data-ar="القيادة والمهارات الشخصية">Leadership &amp; Soft Skills</h3>
+        <ul class="skill-card__list mono">
+          <li data-ar="إدارة فريق تقني">Tech Team Management</li>
+          <li data-ar="تنظيم فعاليات استراتيجي">Strategic Event Organization</li>
+          <li data-ar="التحدث أمام الجمهور">Public Speaking</li>
+          <li data-ar="تواصل فعّال">Effective Communication</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+    <!-- ============ SERVICES ============ -->
+  <section class="section section--alt" id="services">
+    <div class="section__head">
+      <p class="eyebrow"><span class="eyebrow__dot"></span><span data-ar="04 — الخدمات">04 — Services</span></p>
+      <h2 class="section__title" data-ar="إيه اللي أقدر أعمله ليك">What I can do for you</h2>
+    </div>
+
+    <div class="services-grid">
+      <div class="service-card tilt">
+        <span class="service-card__idx mono">/01</span>
+        <h3 data-ar="منطق الباك إند">Back-End Logic</h3>
+        <p data-ar="منطق من ناحية السيرفر، معالجة بيانات، وحل مشاكل خوارزمي مبني عشان يكون صح الأول وسريع بعد كده.">Server-side logic, data handling, and algorithmic problem solving built to be correct first, fast second.</p>
+      </div>
+      <div class="service-card tilt">
+        <span class="service-card__idx mono">/02</span>
+        <h3 data-ar="واجهات ويب مخصصة">Custom Web Interfaces</h3>
+        <p data-ar="واجهات نضيفة ومتجاوبة بـ HTML/CSS/JS — من مواقع بورتفوليو لصفحات هبوط كاملة، كل واحدة على حسب البريف.">Clean, responsive front-ends in HTML/CSS/JS — from portfolio sites to full landing pages, tailored per brief.</p>
+      </div>
+      <div class="service-card tilt">
+        <span class="service-card__idx mono">/03</span>
+        <h3 data-ar="حل المشكلات الخوارزمي">Algorithmic Problem Solving</h3>
+        <p data-ar="تفكير مبني على هياكل البيانات مطبق على مشاكل منتج حقيقية، مش بس تمارين برمجة تنافسية.">Data-structure-first thinking applied to real product problems, not just competitive-programming puzzles.</p>
+      </div>
+      <div class="service-card tilt">
+        <span class="service-card__idx mono">/04</span>
+        <h3 data-ar="قيادة الفعاليات التقنية">Tech Event Leadership</h3>
+        <p data-ar="تخطيط وتنفيذ فعاليات وورش تقنية من الألف للياء، من COOD.X وأبعد من كده.">Planning and running technical events and workshops end to end, from COOD.X and beyond.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="section contact" id="contact">
+    <div class="contact__inner">
+      <div class="contact__copy">
+        <p class="eyebrow"><span class="eyebrow__dot"></span><span data-ar="05 — تواصل">05 — Contact</span></p>
+        <h2 class="section__title" data-ar-html="يلا نبني&lt;br&gt;حاجة مع بعض">Let's build<br>something together</h2>
+        <p class="contact__desc" data-ar="متاح للشغل في الباك إند، واجهات مخصصة، وأي حاجة محتاجة حد بيهتم بالمنطق والواجهة مع بعض.">Open to back-end work, custom front-ends, and anything that needs someone who cares about both the logic and the interface.</p>
+      </div>
+
+      <div class="contact__links">
+        <a href="mailto:minahabeeb716@gmail.com" class="contact-link tilt">
+          <span class="contact-link__icon">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M3 6h18v12H3z" stroke="currentColor" stroke-width="1.6"/><path d="M3 7l9 6 9-6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+          <span class="contact-link__text">
+            <span class="contact-link__label mono" data-ar="البريد الإلكتروني">EMAIL</span>
+            <span class="contact-link__val">minahabeeb716@gmail.com</span>
+          </span>
+        </a>
+
+        <a href="https://wa.me/201223627766" target="_blank" rel="noopener" class="contact-link tilt">
+          <span class="contact-link__icon">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M4 20l1.4-4.2A8 8 0 1112 20a7.9 7.9 0 01-3.8-1L4 20z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+          </span>
+          <span class="contact-link__text">
+            <span class="contact-link__label mono" data-ar="الهاتف / واتساب">PHONE / WHATSAPP</span>
+            <span class="contact-link__val">+20 122 362 7766</span>
+          </span>
+        </a>
+
+        <a href="https://www.instagram.com/minahabeeb4" target="_blank" rel="noopener" class="contact-link tilt">
+          <span class="contact-link__icon">
+            <svg viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.6"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+          </span>
+          <span class="contact-link__text">
+            <span class="contact-link__label mono">INSTAGRAM</span>
+            <span class="contact-link__val">@minahabeeb4</span>
+          </span>
+        </a>
+
+        <a href="https://github.com/minahabeeb716-design" target="_blank" rel="noopener" class="contact-link tilt">
+          <span class="contact-link__icon">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M12 2a10 10 0 00-3.16 19.5c.5.1.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.46-1.15-1.11-1.46-1.11-1.46-.9-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.56-1.11-4.56-4.93 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.6 9.6 0 015 0c1.9-1.29 2.74-1.02 2.74-1.02.56 1.38.21 2.4.1 2.65.65.7 1.03 1.59 1.03 2.68 0 3.83-2.34 4.68-4.57 4.92.36.31.68.92.68 1.85v2.74c0 .26.18.58.69.48A10 10 0 0012 2z" fill="currentColor"/></svg>
+          </span>
+          <span class="contact-link__text">
+            <span class="contact-link__label mono">GITHUB</span>
+            <span class="contact-link__val">minahabeeb716-design</span>
+          </span>
+        </a>
+      </div>
+    </div>
+
+    <footer class="footer">
+      <div class="footer__line"></div>
+      <p class="footer__text" data-ar="© 2026 مينا حبيب جوده — مطور باك إند وطالب علوم حاسب، جامعة سوهاج">© 2026 Mina Habeeb Gouda — Back-End Developer &amp; CS Student, Sohag University</p>
+      <div class="footer__socials mono">
+        <a href="https://github.com/minahabeeb716-design" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.instagram.com/minahabeeb4" target="_blank" rel="noopener">Instagram</a>
+        <a href="mailto:minahabeeb716@gmail.com">Email</a>
+      </div>
+    </footer>
+  </section>
+
+</main>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
